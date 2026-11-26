@@ -1,0 +1,8 @@
+.git
+.impeccable
+.codex
+node_modules
+tests
+*.md
+package*.json
+.gitignore
